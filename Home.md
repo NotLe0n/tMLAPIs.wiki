@@ -1,12 +1,13 @@
 # APIs
 * 1.3
-  * [count](wiki/1.3-count)
-  * [author](wiki/1.3-author)
-  * [mod](wiki/1.3-mod)
-  * [list](wiki/1.3-list)
+  * [count](1.3-count)
+  * [author](1.3-author)
+  * [mod](1.3-mod)
+  * [list](1.3-list)
+  * [history](1.3-history)
 * 1.4
-  * [count](wiki/1.4-count)
-  * [author](wiki/1.4-author)
-  * [mod](wiki/1.4-mod)
-  * [list](wiki/1.4-list)
-* [img](wiki/img)
+  * [count](1.4-count)
+  * [author](1.4-author)
+  * [mod](1.4-mod)
+  * [list](1.4-list)
+* [img](img)
