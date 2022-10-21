@@ -1,13 +1,13 @@
 # APIs
 * 1.3
   * [count](1.3-count)
-  * [author](1.3-author)
   * [mod](1.3-mod)
+  * [author](1.3-author)
   * [list](1.3-list)
   * [history](1.3-history)
 * 1.4
   * [count](1.4-count)
-  * [author](1.4-author)
   * [mod](1.4-mod)
+  * [author](1.4-author)
   * [list](1.4-list)
 * [img](img)
