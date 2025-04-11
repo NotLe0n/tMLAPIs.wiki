@@ -1,4 +1,7 @@
-# APIs
+## Docs
+[Errors](Errors)
+
+## APIs
 * 1.3
   * [count](1.3-count)
   * [mod](1.3-mod)
