@@ -1,5 +1,6 @@
 ## Docs
 [Errors](Errors)
+
 ## APIs
 * 1.3
   * [count](1.3-count)
@@ -12,4 +13,9 @@
   * [mod](1.4-mod)
   * [author](1.4-author)
   * [list](1.4-list)
+  * [list_authors](1.4-list_authors)
+  * history
+    * [mod history](1.4-mod-history)
+    * [author history](1.4-author-history)
+    * [global history](1.4-global-history)
 * [img](img)
