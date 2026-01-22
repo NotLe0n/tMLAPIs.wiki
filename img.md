@@ -3,6 +3,9 @@
 /img/Item_<itemid: number>.png
 ```
 
+# Response
+Content Type: `/image/png`
+
 # Example
 `img/Item_5000.png`
 
